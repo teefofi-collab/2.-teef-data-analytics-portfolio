@@ -1,0 +1,10 @@
+*.xlsx
+*.xls
+*.csv
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
